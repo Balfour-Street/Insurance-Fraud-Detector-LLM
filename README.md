@@ -74,3 +74,7 @@ Insurance Fraud Detector
 - The application uses OpenAI's GPT-3.5-turbo model by default
 - For more consistent results, the temperature parameter is set to 0
 - Analysis results may still vary slightly between runs due to the nature of AI models
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
